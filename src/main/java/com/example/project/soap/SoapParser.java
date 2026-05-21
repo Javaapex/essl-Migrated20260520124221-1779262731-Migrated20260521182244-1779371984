@@ -125,7 +125,7 @@ public class SoapParser {
 
         List<AttendanceSoapData> list = new ArrayList<>();
 
-        org.w3c.dom.Document doc = DocumentBuilderFactory.newInstance()
+        org.w3c.dom.Document doc = DocumentBuilderFactory.getDeclaredConstructor().newInstance()
                 .newDocumentBuilder()
                 .parse(new ByteArrayInputStream(xml.getBytes()));
 
